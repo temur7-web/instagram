@@ -1,0 +1,570 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none !important;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+}
+
+/* --- SIDEBAR --- */
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    width: 75px;
+    /* Yopiq holat */
+    background-color: #000;
+    border-right: 1px solid #262626;
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    z-index: 1000;
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+}
+
+.sidebar:hover {
+    width: 245px;
+    /* Ochiq holat */
+}
+
+/* Logo */
+.sidebar-logo {
+    padding: 12px;
+    margin-bottom: 20px;
+    height: 60px;
+}
+
+.sidebar-logo a {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.logo-icon {
+    font-size: 24px;
+}
+
+.logo-text {
+    margin-left: 20px;
+    font-size: 22px;
+    font-family: 'InstaFont', cursive;
+    /* Agar bo'lsa */
+    display: none;
+}
+
+.sidebar:hover .logo-text {
+    display: block;
+}
+
+/* Nav Menu */
+.nav-menu {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.nav-item:hover {
+    background-color: #1a1a1a;
+}
+
+.nav-item i {
+    font-size: 24px;
+    min-width: 30px;
+}
+
+.nav-item span {
+    margin-left: 16px;
+    font-size: 16px;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.sidebar:hover .nav-item span {
+    opacity: 1;
+}
+
+/* Profil Icon */
+.sidebar-item-profile img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Messages Avatars (Rasmdagi qism) */
+.icon-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.msg-avatars {
+    position: absolute;
+    left: 45px;
+    /* Matn ustiga chiqmasligi uchun */
+    display: flex;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.sidebar:hover .msg-avatars {
+    opacity: 1;
+}
+
+.msg-avatars img {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 2px solid #000;
+    margin-left: -8px;
+}
+
+/* Sidebar Footer */
+.sidebar-footer {
+    margin-top: auto;
+    border-top: 1px solid #262626;
+    padding-top: 10px;
+}
+
+/* --- MAIN CONTENT --- */
+.main-content {
+    margin-left: 75px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+}
+
+.profile-header {
+    width: 100%;
+    max-width: 935px;
+    display: flex;
+    padding: 0 20px;
+    margin-bottom: 44px;
+}
+
+.profile-image-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.main-profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    padding: 2px;
+    border: 1px solid #262626;
+}
+
+.profile-info-section {
+    flex: 2;
+    padding-left: 30px;
+}
+
+.user-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.user-row h2 {
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.btn {
+    background-color: #363636;
+    color: white;
+    border: none;
+    padding: 7px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #262626;
+}
+
+.stats-row {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.bio-name {
+    font-weight: 600;
+}
+.story-circle{
+    position: relative;
+    left: 34px;
+    top: 50px;
+}/* Tablarni link sifatida to'g'rilash */
+.profile-tabs a.tab-item {
+    text-decoration: none; /* Tagida chiziq bo'lmasligi uchun */
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 15px 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: #a8a8a8; /* Oddiy holatda kulrang */
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+/* Aktiv bo'lganda oq rang va tepasidagi chiziq */
+.profile-tabs a.tab-item.active {
+    color: #fff;
+    border-top: 1px solid #fff;
+    margin-top: -1px; /* Border-top chiqishi uchun */
+}
+
+.profile-tabs a.tab-item:hover {
+    color: #fff; /* Sichqoncha borganda oqarishi uchun */
+}
+/* Story Section */
+.story-section {
+    width: 100%;
+    max-width: 935px;
+    padding: 0 40px;
+    margin-bottom: 50px;
+}
+
+.story-circle {
+    width: 77px;
+    height: 77px;
+    border-radius: 50%;
+    border: 1px solid #262626;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    color: #a8a8a8;
+    background-color: #121212;
+    margin-bottom: 10px;
+}
+
+/* Tabs */
+.profile-tabs {
+    width: 100%;
+    max-width: 935px;
+    border-top: 1px solid #262626;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.tab-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 15px 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: #a8a8a8;
+    text-transform: uppercase;
+    cursor: pointer;
+
+}
+
+.tab-item.active {
+    color: #fff;
+    border-top: 1px solid #fff;
+    margin-top: -1px;
+}
+
+.posts-container {
+    width: 100%;
+    max-width: 1235px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+.floating-messages {
+    position: fixed; /* Sahifa surilsa ham joyida turadi */
+    bottom: 20px;    /* Pastdan masofa */
+    right: 20px;     /* O'ngdan masofa */
+    background-color: #262626; /* To'q kulrang fon */
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    border-radius: 30px; /* Dumaloq shakl */
+    width: 280px;      /* Panel kengligi */
+    height: 50px;
+    cursor: pointer;
+    z-index: 9999;     /* Hamma narsaning ustida turishi uchun */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    transition: background-color 0.2s;
+}
+
+.floating-messages:hover {
+    background-color: #363636; /* Sichqoncha borganda biroz yorishadi */
+}
+
+.msg-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+
+.msg-content i {
+    font-size: 20px;
+    transform: rotate(-20deg); /* Telegram/Insta ikonkasi kabi qiya */
+}
+
+.msg-avatars {
+    display: flex;
+    align-items: center;
+}
+
+.msg-avatars img {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid #262626;
+    margin-left: -10px; /* Rasmlarni bir-birining ustiga o'tkazish */
+    object-fit: cover;
+}
+
+/* Birinchi rasmda margin-left bo'lmasligi kerak */
+.msg-avatars img:first-child {
+    margin-left: 0;
+}
+.posts-grid {
+    max-width: 1235px;
+    display: flex;
+   flex-wrap: wrap;
+}
+
+.post-item {
+    width: 300px;
+    height: 400px;
+
+}
+
+.post-card {
+
+    position: relative;
+    background-color: #1a1a1a;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.post-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* HOVER HOLATI */
+.post-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.4) 0%, transparent 40%);
+    display: flex;
+    align-items: flex-end;
+    /* Pastdan chiqadi */
+    padding: 15px;
+    opacity: 0;
+    /* Normalda ko'rinmaydi */
+    transition: opacity 0.3s ease;
+}
+
+.post-card:hover .post-hover {
+    opacity: 1;
+}
+
+.post-card:hover img {
+    transform: scale(1.05);
+    /* Rasm biroz kattalashadi */
+}
+
+/* KO'RISHLAR SONI (VIEW INFO) */
+.view-info {
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-family: -apple-system, sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.view-info i {
+    font-size: 22px;
+    /* Play ikonkasi */
+}
+
+/* Responsive qilish (agar kerak bo'lsa) */
+@media (max-width: 768px) {
+    .posts-grid {
+        gap: 2px;
+    }
+}
+
+/* ASOSIY KONTEYNER */
+.user-posts-container {
+    width: 100%;
+    max-width: 1235px;
+    /* Instagram'ning standart kengligi */
+    margin: 0 auto;
+}
+
+/* SETKA (GRID) */
+.insta-grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* HAR BIR POST ELEMENTI */
+.insta-post {
+    width: 300px;
+    height: 450px;
+    position: relative;
+    aspect-ratio: 1 / 1;
+    /* Kvadrat shakl */
+    background-color: #121212;
+    cursor: pointer;
+}
+
+.insta-post img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* HOVER OVERLAY (YASHIRIN QATLAM) */
+.post-stats-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Shaffof qoraytirish */
+    display: none;
+    /* Normalda ko'rinmaydi */
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+/* HOVER BO'LGANDA OVERLAY CHIQADI */
+.insta-post:hover .post-stats-overlay {
+    display: flex;
+    /* Faqat sichqoncha borganda ko'rinadi */
+}
+
+/* STATISTIKA WRAPPER (LAYK VA KAMENT) */
+.stats-wrapper {
+    display: flex;
+    gap: 30px;
+    /* Ikonkalar orasidagi masofa */
+}
+
+.stat-group {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    /* Ikonka va raqam orasi */
+    color: white;
+    font-family: -apple-system, sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.stat-group i {
+    font-size: 19px;
+    /* Ikonka o'lchami */
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #262626;
+}
+
+.btn-dark-custom {
+    background-color: #363636;
+    color: white;
+    border: none;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.btn-dark-custom:hover {
+    background-color: #262626;
+    color: white;
+}
+
+.stats span {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.icon-section {
+    border-top: 1px solid #262626;
+    margin-top: 50px;
+}
+
+.story-circle {
+    width: 77px;
+    height: 77px;
+    border: 1px solid #262626;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    color: #a8a8a8;
+}
+.bob{
+    width: 330px;
+    height: 45px;
+    border: none;
+    border-radius: 15px;
+    background-color: #363636;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.bbbb{
+    gap:20px ;
+    width: 780px;
+   
+}

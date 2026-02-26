@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram - Home</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="./home.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+    <div class="container">
+ <aside class="sidebar">
+        <div class="sidebar-logo">
+            <a href="./home.html">
+                <i class="bi bi-instagram logo-icon"></i>
+                <span class="logo-text">Instagram</span>
+            </a>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="./home.html" class="nav-item">
+                <i class="bi bi-house-door-fill"></i>
+                <span>Home</span>
+            </a>
+            <a href="./reals.html" class="nav-item">
+                <i class="bi bi-play-btn"></i>
+                <span>Reels</span>
+            </a>
+            <a href="./mesage.html" class="nav-item">
+                <div class="icon-wrapper">
+                    <i class="bi bi-send"></i>
+                    
+                </div>
+                <span>Messages</span>
+            </a>
+            <a href="./sorch.htm" class="nav-item">
+                <i class="bi bi-search"></i>
+                <span>Search</span>
+            </a>
+            <a href="./explore.html" class="nav-item">
+                <i class="bi bi-compass"></i>
+                <span>Explore</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="bi bi-heart"></i>
+                <span>Notifications</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="bi bi-plus-square"></i>
+                <span>Create</span>
+            </a>
+            <a href="./index.html" class="nav-item">
+                <div class="sidebar-item-profile">
+                    <img src="./img/ttem.jpg" alt="me">
+                </div>
+                <span>Profile</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="#" class="nav-item">
+                <i class="bi bi-list"></i>
+                <span>More</span>
+            </a>
+            <a href="#" class="nav-item meta-item">
+                <i class="bi bi-grid-3x3-gap"></i>
+                <span>Also from Meta</span>
+            </a>
+        </div>
+    </aside>
+    <section class="stories-container">
+        <button class="story-btn prev" id="prevBtn" onclick="scrollStories(-300)" style="display: none;">
+            <i class="bi bi-chevron-left"></i>
+        </button>
+
+        <div class="stories-wrapper" id="storyWrapper">
+            <div class="story-item">
+                <div class="story-ring live">
+                    <img src="https://i.pravatar.cc/150?u=1" alt="">
+                </div>
+                <span>jamoldin_</span>
+            </div>
+            <div class="story-item"><div class="story-ring"><img src="https://i.pravatar.cc/150?u=2"></div><span>_qs1mvccc</span></div>
+            <div class="story-item"><div class="story-ring"><img src="https://i.pravatar.cc/150?u=3"></div><span>mhmmdvl</span></div>
+            <div class="story-item"><div class="story-ring"><img src="https://i.pravatar.cc/150?u=4"></div><span>abdumallk</span></div>
+            <div class="story-item"><div class="story-ring"><img src="https://i.pravatar.cc/150?u=5"></div><span>the.neeya_</span></div>
+            <div class="story-item"><div class="story-ring"><img src="https://i.pravatar.cc/150?u=6"></div><span>jalolof_13</span></div>
+            <div class="story-item"><div class="story-ring"><img src="https://i.pravatar.cc/150?u=7"></div><span>boltaboev</span></div>
+            <div class="story-item"><div class="story-ring"><img src="https://i.pravatar.cc/150?u=8"></div><span>kibrca.o9o</span></div>
+            <div class="story-item"><div class="story-ring"><img src="https://i.pravatar.cc/150?u=9"></div><span>alijon__</span></div>
+            <div class="story-item"><div class="story-ring"><img src="https://i.pravatar.cc/150?u=10"></div><span>user_10</span></div>
+            <div class="story-item"><div class="story-ring"><img src="https://i.pravatar.cc/150?u=11"></div><span>user_11</span></div>
+            <div class="story-item"><div class="story-ring"><img src="https://i.pravatar.cc/150?u=12"></div><span>user_12</span></div>
+        </div>
+
+        <button class="story-btn next" id="nextBtn" onclick="scrollStories(300)">
+            <i class="bi bi-chevron-right"></i>
+        </button>
+    </section>
+
+    <main class="reels-feed" id="reelsFeed">
+        
+        <article class="reels-post">
+            <header class="post-header">
+                <div class="user-info">
+                    <div class="user-pic-ring active">
+                        <img src="./img/m6.jpg" alt="sarvar_bahodir">
+                    </div>
+                    <div class="user-details">
+                        <span class="username">sarvar_bahodir <span class="time">• 10w</span></span>
+                        <span class="audio-tag">Original ovoz</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="follow-btn">Follow</button>
+                    <i class="bi bi-three-dots"></i>
+                </div>
+            </header>
+
+            <div class="post-video-container">
+                <div class="video-overlay-text">
+                </div>
+                <div class="video-placeholder">
+                    <video src="./vidio/qiz9.mp4" autoplay muted loop playsinline style="width: 100%; height: 100%; object-fit: cover;"></video>
+                </div>
+                <div class="muted-icon">
+                    <i class="bi bi-volume-mute-fill"></i>
+                </div>
+            </div>
+
+            <footer class="post-actions-below">
+                <div class="main-actions">
+                    <div class="action-item"><i class="bi bi-heart"></i><span>913</span></div>
+                    <div class="action-item"><i class="bi bi-chat"></i><span>28</span></div>
+                    <div class="action-item"><i class="bi bi-send"></i></div>
+                </div>
+                <div class="action-item bookmark-icon"><i class="bi bi-bookmark"></i></div>
+            </footer>
+
+            <div class="post-caption-section">
+                <p><b>sarvar_bahodir</b> Pubg haqida...</p>
+                <span class="translation">See translation</span>
+            </div>
+        </article>
+
+
+        <!-- 2 -->
+
+         <article class="reels-post">
+            <header class="post-header">
+                <div class="user-info">
+                    <div class="user-pic-ring active">
+                        <img src="./img/m3.jpg" alt="sarvar_bahodir">
+                    </div>
+                    <div class="user-details">
+                        <span class="username">olimjanov8 <span class="time">• 10w</span></span>
+                        <span class="audio-tag">Original ovoz</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="follow-btn">Follow</button>
+                    <i class="bi bi-three-dots"></i>
+                </div>
+            </header>
+
+            <div class="post-video-container">
+                <div class="video-overlay-text">
+                </div>
+                <div class="video-placeholder">
+                                        <video src="./vidio/2-vv.mp4" autoplay muted loop playsinline style="width: 100%; height: 100%; object-fit: cover;"></video>
+
+                </div>
+                <div class="muted-icon">
+                    <i class="bi bi-volume-mute-fill"></i>
+                </div>
+            </div>
+
+            <footer class="post-actions-below">
+                <div class="main-actions">
+                    <div class="action-item"><i class="bi bi-heart"></i><span>913</span></div>
+                    <div class="action-item"><i class="bi bi-chat"></i><span>28</span></div>
+                    <div class="action-item"><i class="bi bi-send"></i></div>
+                </div>
+                <div class="action-item bookmark-icon"><i class="bi bi-bookmark"></i></div>
+            </footer>
+
+            <div class="post-caption-section">
+                <p><b>sarvar_bahodir</b> dasturlash...</p>
+                <span class="translation">See translation</span>
+            </div>
+        </article>
+
+        <!-- 3 -->
+          <article class="reels-post">
+            <header class="post-header">
+                <div class="user-info">
+                    <div class="user-pic-ring active">
+                        <img src="./img/m6.jpg" alt="sarvar_bahodir">
+                    </div>
+                    <div class="user-details">
+                        <span class="username">jovohir_12 <span class="time">• 10w</span></span>
+                        <span class="audio-tag">Original ovoz</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="follow-btn">Follow</button>
+                    <i class="bi bi-three-dots"></i>
+                </div>
+            </header>
+
+            <div class="post-video-container">
+                <div class="video-overlay-text">
+                </div>
+                <div class="video-placeholder">
+                                        <video src="./vidio/1-vv.mp4" autoplay muted loop playsinline style="width: 100%; height: 100%; object-fit: cover;"></video>
+
+                </div>
+                <div class="muted-icon">
+                    <i class="bi bi-volume-mute-fill"></i>
+                </div>
+            </div>
+
+            <footer class="post-actions-below">
+                <div class="main-actions">
+                    <div class="action-item"><i class="bi bi-heart"></i><span>913</span></div>
+                    <div class="action-item"><i class="bi bi-chat"></i><span>28</span></div>
+                    <div class="action-item"><i class="bi bi-send"></i></div>
+                </div>
+                <div class="action-item bookmark-icon"><i class="bi bi-bookmark"></i></div>
+            </footer>
+
+            <div class="post-caption-section">
+                <p><b>sarvar_bahodir</b> fikringiz qoldiring...</p>
+                <span class="translation">See translation</span>
+            </div>
+        </article>
+
+        <!-- 4 -->
+
+         <article class="reels-post">
+            <header class="post-header">
+                <div class="user-info">
+                    <div class="user-pic-ring active">
+                        <img src="./img/m2.jpg" alt="sarvar_bahodir">
+                    </div>
+                    <div class="user-details">
+                        <span class="username">azizbek7 <span class="time">• 10w</span></span>
+                        <span class="audio-tag">Original ovoz</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="follow-btn">Follow</button>
+                    <i class="bi bi-three-dots"></i>
+                </div>
+            </header>
+
+            <div class="post-video-container">
+                <div class="video-overlay-text">
+                </div>
+                <div class="video-placeholder">
+                                      <video src="./vidio/qiz4.mp4" autoplay muted loop playsinline style="width: 100%; height: 100%; object-fit: cover;"></video>
+
+                </div>
+                <div class="muted-icon">
+                    <i class="bi bi-volume-mute-fill"></i>
+                </div>
+            </div>
+
+            <footer class="post-actions-below">
+                <div class="main-actions">
+                    <div class="action-item"><i class="bi bi-heart"></i><span>913</span></div>
+                    <div class="action-item"><i class="bi bi-chat"></i><span>28</span></div>
+                    <div class="action-item"><i class="bi bi-send"></i></div>
+                </div>
+                <div class="action-item bookmark-icon"><i class="bi bi-bookmark"></i></div>
+            </footer>
+
+            <div class="post-caption-section">
+                <p><b>sarvar_bahodir</b> Yana o’zingiz bilasiz...</p>
+                <span class="translation">See translation</span>
+            </div>
+        </article>
+        <!-- 5 -->
+
+         <article class="reels-post">
+            <header class="post-header">
+                <div class="user-info">
+                    <div class="user-pic-ring active">
+                        <img src="./img/m7.jpg" alt="sarvar_bahodir">
+                    </div>
+                    <div class="user-details">
+                        <span class="username">bilol_orginal <span class="time">• 10w</span></span>
+                        <span class="audio-tag">Original ovoz</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="follow-btn">Follow</button>
+                    <i class="bi bi-three-dots"></i>
+                </div>
+            </header>
+
+            <div class="post-video-container">
+                <div class="video-overlay-text">
+                </div>
+                <div class="video-placeholder">
+                                        <video src="./vidio/qiz11.mp4" autoplay muted loop playsinline style="width: 100%; height: 100%; object-fit: cover;"></video>
+
+                </div>
+                <div class="muted-icon">
+                    <i class="bi bi-volume-mute-fill"></i>
+                </div>
+            </div>
+
+            <footer class="post-actions-below">
+                <div class="main-actions">
+                    <div class="action-item"><i class="bi bi-heart"></i><span>913</span></div>
+                    <div class="action-item"><i class="bi bi-chat"></i><span>28</span></div>
+                    <div class="action-item"><i class="bi bi-send"></i></div>
+                </div>
+                <div class="action-item bookmark-icon"><i class="bi bi-bookmark"></i></div>
+            </footer>
+
+            <div class="post-caption-section">
+                <p><b>sarvar_bahodir</b> Yana o’zingiz bilasiz...</p>
+                <span class="translation">See translation</span>
+            </div>
+        </article>
+        </main>
+
+    <script>
+        const wrapper = document.getElementById('storyWrapper');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+
+        function scrollStories(amount) {
+            wrapper.scrollBy({ left: amount, behavior: 'smooth' });
+        }
+
+        wrapper.addEventListener('scroll', () => {
+            prevBtn.style.display = wrapper.scrollLeft > 20 ? 'flex' : 'none';
+            nextBtn.style.display = (wrapper.scrollLeft + wrapper.clientWidth >= wrapper.scrollWidth - 20) ? 'none' : 'flex';
+        });
+    </script>
+
+
+</div>
+<div class="floating-messages">
+    <div class="msg-content">
+        <i class="bi bi-send"></i>
+        <span>Messages</span>
+    </div>
+    <div class="msg-avatars">
+        <img src="./img/ttem.jpg" alt="user">
+        <img src="./img/ttem.jpg" alt="user">
+        <img src="./img/ttem.jpg" alt="user">
+    </div>
+</div>
+</body>
+</html>
